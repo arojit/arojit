@@ -23,18 +23,7 @@ AI-powered coding practice and technical interview platform.
 **Highlights:** Live code execution, AI interviews, reusable rubrics,
 skill analytics and multi-language compiler infrastructure.
 
-[Website](https://codingcanvas.io) · [Architecture](PROJECT_LINK)
-
-### Security RAG Agent
-Cybersecurity assistant using vector search, FAISS, FastAPI and LLMs.
-
-[Source Code](REPOSITORY_LINK) · [Architecture](DOCUMENTATION_LINK)
-
-### Distributed Code Execution Engine
-Container-based execution service supporting Python, Java, C++, Go,
-Rust, JavaScript and TypeScript.
-
-[Source Code](REPOSITORY_LINK)
+[Website](https://codingcanvas.io) 
 
 ## Engineering Focus
 
@@ -44,6 +33,6 @@ Rust, JavaScript and TypeScript.
 
 ## Connect
 
-- [LinkedIn](YOUR_LINKEDIN)
+- [LinkedIn](https://www.linkedin.com/in/arojit-ghosh/)
 - [CodingCanvas](https://codingcanvas.io)
-- [Email](mailto:YOUR_EMAIL)
+- [Email](mailto:ghosh.ari6@gmail.com)
