@@ -5,9 +5,9 @@ AI-powered developer platforms, and cloud-native applications.
 
 Currently:
 - Senior Software Engineer working in Product Security
-- Founder of [CodingCanvas](https://codingcanvas.io)
-- Building AI agents, RAG systems, and technical interview infrastructure
-
+- Creator of [CodingCanvas.io](https://codingcanvas.io)
+- Building AI agents, RAG systems, and traditional applications
+  
 ## What I Work On
 
 - Distributed backend systems using Python, Java and Django
